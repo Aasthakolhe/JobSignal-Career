@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local database (contains user accounts - never commit)
+jobsignal.db
+
+# Large raw/intermediate data files
+data/fake_job_postings.csv
+data/final_trust_scores.csv
+data/with_salary_scores.csv
+data/daily_snapshots/
+data/listing_history.csv
+
+# Editor / OS
+.vscode/
+.DS_Store
+streamlit_log*.txt
